@@ -1,0 +1,297 @@
+{
+ "rev": 1,
+ "spots": {
+  "checked": "2026-12-24",
+  "list": [
+   {
+    "id": "grill",
+    "kind": "맛집",
+    "name": "오이도 정동진",
+    "addr": "오이도로 151-1",
+    "when": "매일 24시간",
+    "text": "모차렐라치즈 조개구이와 해물라면을 파는 바닷가 식당입니다.",
+    "tel": "031-497-0895",
+    "near": [
+     "tree",
+     "light"
+    ],
+    "src": [
+     [
+      "한국관광공사",
+      "https://info.koreacharts.com/tour/2781817/contents.html"
+     ]
+    ]
+   },
+   {
+    "id": "tower",
+    "kind": "맛집",
+    "name": "청춘조개 본점",
+    "addr": "오이도로 199-1",
+    "when": "일~목 11:00~01:00, 금·토 10:00~03:00",
+    "text": "조개구이 무한리필과 가리비타워. 반려동물과 함께 갈 수 있습니다.",
+    "tel": "0507-1412-5227",
+    "near": [
+     "ship",
+     "sunset"
+    ],
+    "src": [
+     [
+      "한국관광공사",
+      "https://info.koreacharts.com/tour/2830624/contents.html"
+     ]
+    ]
+   },
+   {
+    "id": "tent",
+    "kind": "맛집",
+    "name": "조개포차",
+    "addr": "오이도로 215",
+    "when": "평일 11:00, 주말 10:00에 열어 새벽까지",
+    "text": "제철 조개 한 상이 대표 메뉴입니다. 셀프바에 라면과 떡볶이가 있습니다.",
+    "tel": "0507-1406-7338",
+    "near": [
+     "ship",
+     "hut"
+    ],
+    "src": [
+     [
+      "한국관광공사",
+      "https://info.koreacharts.com/tour/2751431/contents.html"
+     ]
+    ]
+   },
+   {
+    "id": "pot",
+    "kind": "볼거리",
+    "name": "시흥오이도박물관",
+    "addr": "오이도로 332",
+    "when": "10:00~18:00, 월요일 휴관",
+    "text": "3층 상설전시는 무료입니다. 2층에는 9세까지 권하는 어린이체험실이 있습니다.",
+    "go": [
+     "어린이체험실 예약하기",
+     "https://oidomuseum.siheung.go.kr/museum/children.hs"
+    ],
+    "news": {
+     "text": "12월 26일 11:00, 13:00에 무료 가족 체험 ‘오이도의 하모니’가 열립니다.",
+     "until": "2026-12-26"
+    },
+    "near": [
+     "hut",
+     "mud"
+    ],
+    "src": [
+     [
+      "박물관 누리집",
+      "https://oidomuseum.siheung.go.kr/museum/museum.hs"
+     ]
+    ]
+   },
+   {
+    "id": "hut",
+    "kind": "볼거리",
+    "name": "오이도 선사유적공원",
+    "addr": "서해안로 113-27",
+    "when": "패총전시관 10:00~17:00, 월요일 휴관",
+    "text": "조개더미가 나온 언덕입니다. 전망대 카페는 매일 21:30까지 엽니다.",
+    "go": [
+     "공원 이용안내 보기",
+     "https://oidomuseum.siheung.go.kr/park/guide.hs"
+    ],
+    "news": {
+     "text": "무료 만들기 체험을 12월 31일까지 누리집에서 예약받습니다.",
+     "until": "2026-12-31"
+    },
+    "near": [
+     [
+      "hill",
+      "",
+      "모형에서 보기"
+     ],
+     "pot"
+    ],
+    "src": [
+     [
+      "공원 누리집",
+      "https://oidomuseum.siheung.go.kr/park/guide.hs"
+     ]
+    ]
+   },
+   {
+    "id": "mud",
+    "kind": "볼거리",
+    "name": "오이도 갯벌체험",
+    "addr": "오이도로 156",
+    "when": "운영일과 체험비는 전화로 확인",
+    "text": "갯벌에서 조개를 캡니다. 입장은 무료이고 체험비는 따로 냅니다.",
+    "tel": "031-319-0205",
+    "near": [
+     "pier",
+     "road"
+    ],
+    "src": [
+     [
+      "한국관광공사",
+      "https://info.koreacharts.com/tour/129328/contents.html"
+     ]
+    ]
+   },
+   {
+    "id": "wave",
+    "kind": "볼거리",
+    "name": "시흥 웨이브파크",
+    "addr": "거북섬둘레길 42",
+    "when": "지금은 휴장",
+    "text": "인공 파도에서 서핑을 배우는 곳입니다. 서프존은 2026년 10월 31일에 시즌을 마쳤습니다.",
+    "go": [
+     "다음 시즌 소식 보기",
+     "https://www.wavepark.co.kr/main"
+    ],
+    "near": [
+     [
+      "room",
+      "440m"
+     ],
+     [
+      "pool",
+      "460m"
+     ]
+    ],
+    "src": [
+     [
+      "웨이브파크 공지",
+      "https://www.wavepark.co.kr/board/notice"
+     ]
+    ]
+   },
+   {
+    "id": "inn",
+    "kind": "숙소",
+    "name": "빨간등대관광호텔",
+    "addr": "오이도로135번길 10",
+    "when": "입실 15:00, 퇴실 11:00",
+    "text": "조개구이 거리 바로 곁입니다. 7층에 투숙객용 루프탑이 있습니다.",
+    "trip": {
+     "page": "https://kr.trip.com/hotels/siheung-si-hotel-detail-58613613/oido-red-lighthouse-tourist-hotel/",
+     "partner": ""
+    },
+    "near": [
+     [
+      "tree",
+      "130m"
+     ],
+     [
+      "light",
+      "240m"
+     ]
+    ],
+    "src": [
+     [
+      "한국관광공사",
+      "https://info.koreacharts.com/tour/4165878/contents.html"
+     ],
+     [
+      "트립닷컴",
+      "https://kr.trip.com/hotels/siheung-si-hotel-detail-58613613/oido-red-lighthouse-tourist-hotel/"
+     ]
+    ]
+   },
+   {
+    "id": "pool",
+    "kind": "숙소",
+    "name": "웨이브엠호텔 웨스트",
+    "addr": "거북섬로 112",
+    "when": "입실 15:00, 퇴실 11:00",
+    "text": "서해 노을을 보며 헤엄치는 인피니티풀이 있습니다.",
+    "trip": {
+     "page": "https://kr.trip.com/hotels/siheung-si-hotel-detail-117203240/wave-m-hotel-west/",
+     "partner": ""
+    },
+    "near": [
+     [
+      "pot",
+      "2km"
+     ],
+     [
+      "light",
+      "3km"
+     ]
+    ],
+    "src": [
+     [
+      "한국관광공사",
+      "https://info.koreacharts.com/tour/3585783/contents.html"
+     ],
+     [
+      "트립닷컴",
+      "https://kr.trip.com/hotels/siheung-si-hotel-detail-117203240/wave-m-hotel-west/"
+     ]
+    ]
+   },
+   {
+    "id": "room",
+    "kind": "숙소",
+    "name": "웨이브엠호텔 이스트",
+    "addr": "거북섬로 130",
+    "when": "입실 15:00, 퇴실 11:00",
+    "text": "바다가 보이는 객실과 인피니티풀, 어린이 놀이공간이 있습니다.",
+    "trip": {
+     "page": "https://kr.trip.com/hotels/siheung-si-hotel-detail-123396805/wave-m-hotel-east/",
+     "partner": ""
+    },
+    "near": [
+     [
+      "wave",
+      "440m"
+     ],
+     [
+      "pot",
+      "2km"
+     ]
+    ],
+    "src": [
+     [
+      "한국관광공사",
+      "https://info.koreacharts.com/tour/3571309/contents.html"
+     ],
+     [
+      "트립닷컴",
+      "https://kr.trip.com/hotels/siheung-si-hotel-detail-123396805/wave-m-hotel-east/"
+     ]
+    ]
+   }
+  ]
+ },
+ "notices": [
+  {
+   "id": "wave-closed",
+   "date": "2026-12-24",
+   "title": "웨이브파크는 지금 휴장 중입니다",
+   "text": "서프존이 10월 31일에 시즌을 마쳤습니다. 다음 시즌 소식은 누리집에서 확인하세요.",
+   "link": [
+    "웨이브파크 공지 보기",
+    "https://www.wavepark.co.kr/board/notice"
+   ],
+   "spot": "wave"
+  },
+  {
+   "id": "museum-harmony",
+   "date": "2026-12-24",
+   "title": "오이도박물관 무료 가족 체험",
+   "text": "‘오이도의 하모니’가 12월 26일 11:00, 13:00에 열립니다. 접수는 현장에서 합니다.",
+   "until": "2026-12-26",
+   "spot": "pot"
+  },
+  {
+   "id": "park-make",
+   "date": "2026-12-24",
+   "title": "선사유적공원 만들기 체험 예약",
+   "text": "무료 만들기 체험을 12월 31일까지 누리집에서 예약받습니다.",
+   "until": "2026-12-31",
+   "link": [
+    "공원 이용안내 보기",
+    "https://oidomuseum.siheung.go.kr/park/guide.hs"
+   ],
+   "spot": "hut"
+  }
+ ]
+}
